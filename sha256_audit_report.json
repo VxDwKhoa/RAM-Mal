@@ -1,0 +1,275 @@
+{
+  "generated_at_utc": "2026-12-14T20:14:38.673979+00:00",
+  "dataset": "BODMAS",
+  "feature_version": "bodmas_ember2381_v1",
+  "raw_audit": {
+    "npz": {
+      "path": "D:\\SOICT\\RAM-Mal\\BODMAS\\bodmas.npz",
+      "X_shape": [
+        134435,
+        2381
+      ],
+      "X_dtype": "float32",
+      "X_nan_count": 0,
+      "X_inf_count": 0,
+      "X_min": -654044672.0,
+      "X_max": 4294967296.0,
+      "y_shape": [
+        134435
+      ],
+      "y_dtype": "int32",
+      "y_counts": {
+        "0": 77142,
+        "1": 57293
+      }
+    },
+    "metadata": {
+      "path": "D:\\SOICT\\RAM-Mal\\BODMAS\\bodmas_metadata.csv",
+      "num_rows": 134435,
+      "unique_sha_count": 134435,
+      "naive_timestamp_count": 3712,
+      "nat_count": 0,
+      "pre_2019_08_benign_count": 10731,
+      "pre_2019_08_malware_count": 0,
+      "raw_unique_malware_families": 582,
+      "case_folded_unique_malware_families": 581,
+      "ambiguous_family_rows_total": 8,
+      "ambiguous_family_breakdown": {
+        "Unknown": 5,
+        "unknown": 2,
+        "generic": 1
+      },
+      "non_sha256_count": 7,
+      "non_sha256_rows": [
+        {
+          "sample_id": 47283,
+          "sha": "VirusShare_8572de0993db42d958ff66d275753e15",
+          "binary_label": 0,
+          "timestamp": "2020-01-01T00:00:00+00:00",
+          "family": ""
+        },
+        {
+          "sample_id": 47900,
+          "sha": "VirusShare_36083bd80f56f203b1a36ae101f21c82",
+          "binary_label": 0,
+          "timestamp": "2020-01-01T00:00:00+00:00",
+          "family": ""
+        },
+        {
+          "sample_id": 48431,
+          "sha": "VirusShare_5690e8f028b2e990bdd77c2cb2f38c79",
+          "binary_label": 0,
+          "timestamp": "2020-01-01T00:00:00+00:00",
+          "family": ""
+        },
+        {
+          "sample_id": 49432,
+          "sha": "VirusShare_aca0f3c8173578fe7f4de7d68c9b4712",
+          "binary_label": 0,
+          "timestamp": "2020-01-01T00:00:00+00:00",
+          "family": ""
+        },
+        {
+          "sample_id": 50016,
+          "sha": "VirusShare_1fcd31f03020ea40f4d385039cd79314",
+          "binary_label": 0,
+          "timestamp": "2020-01-01T00:00:00+00:00",
+          "family": ""
+        },
+        {
+          "sample_id": 50362,
+          "sha": "VirusShare_cf20781addf26dfd8d3e070c4e51210d",
+          "binary_label": 0,
+          "timestamp": "2020-01-01T00:00:00+00:00",
+          "family": ""
+        },
+        {
+          "sample_id": 51295,
+          "sha": "VirusShare_7308ae45f6ecf10f933a67aabdc67abc",
+          "binary_label": 0,
+          "timestamp": "2020-01-01T00:00:00+00:00",
+          "family": ""
+        }
+      ]
+    },
+    "malware_category": {
+      "path": "D:\\SOICT\\RAM-Mal\\BODMAS\\bodmas_malware_category.csv",
+      "num_rows": 57293,
+      "unique_sha256_count": 57293,
+      "overlap_with_malware": 57293,
+      "overlap_with_benign": 0
+    },
+    "exact_feature_duplicates": {
+      "duplicate_pair_count": 7,
+      "pairs": [
+        {
+          "earliest_sample_id": 33595,
+          "duplicate_sample_id": 33654,
+          "earliest_sha": "608d1ff29e3d3d35e933599e71f037d7387d862c46fdb39c87ad014b994841de",
+          "duplicate_sha": "0b030c3af7aff2e59dedb380ea1589d7976653c62af9feb755f0d64b0998cede",
+          "earliest_timestamp": "2019-11-18T22:01:17+00:00",
+          "duplicate_timestamp": "2019-11-18T22:01:59+00:00",
+          "earliest_family": "warezov",
+          "duplicate_family": "warezov",
+          "binary_label": 1,
+          "x_hash": "59811f4d8dd5f35884f85b6d749cf28c0ebd7247822c5a529b23e5f14420aec2"
+        },
+        {
+          "earliest_sample_id": 77,
+          "duplicate_sample_id": 47283,
+          "earliest_sha": "58ffe2e5f65ca9f39ecdbef14bc773e27149bf5139dac80d9ac9f05db2b6ca01",
+          "duplicate_sha": "VirusShare_8572de0993db42d958ff66d275753e15",
+          "earliest_timestamp": "2010-09-26T21:15:09+00:00",
+          "duplicate_timestamp": "2020-01-01T00:00:00+00:00",
+          "earliest_family": "benign",
+          "duplicate_family": "benign",
+          "binary_label": 0,
+          "x_hash": "1aa5adb1fabb6e18ccba77f7fd8865e2d942ba70ffb77a43e1b0864fd9e58d33"
+        },
+        {
+          "earliest_sample_id": 335,
+          "duplicate_sample_id": 48431,
+          "earliest_sha": "06f98dc500e55f40e6db56200a9e3fabc8e8aac4c714d0fda93e28c1aedcbacb",
+          "duplicate_sha": "VirusShare_5690e8f028b2e990bdd77c2cb2f38c79",
+          "earliest_timestamp": "2014-10-18T07:07:57+00:00",
+          "duplicate_timestamp": "2020-01-01T00:00:00+00:00",
+          "earliest_family": "benign",
+          "duplicate_family": "benign",
+          "binary_label": 0,
+          "x_hash": "65dadac288f132cb354cffd73b18eef016ff2c83584db87cd216d9b99beabbe8"
+        },
+        {
+          "earliest_sample_id": 340,
+          "duplicate_sample_id": 50016,
+          "earliest_sha": "9c7cb1f4e51e7200d2938ce0af7ba90ab84424ee324b2a3da0946b777c81ef8f",
+          "duplicate_sha": "VirusShare_1fcd31f03020ea40f4d385039cd79314",
+          "earliest_timestamp": "2014-10-29T19:31:13+00:00",
+          "duplicate_timestamp": "2020-01-01T00:00:00+00:00",
+          "earliest_family": "benign",
+          "duplicate_family": "benign",
+          "binary_label": 0,
+          "x_hash": "21998213de7972fcb6c6714737ede3cda0a6f1ddf985be67159c6baedcbc1a47"
+        },
+        {
+          "earliest_sample_id": 1935,
+          "duplicate_sample_id": 50362,
+          "earliest_sha": "09761067328b24dbc77c4e4d501afacc1131dad04a92010a27ec1e0323dad343",
+          "duplicate_sha": "VirusShare_cf20781addf26dfd8d3e070c4e51210d",
+          "earliest_timestamp": "2015-01-13T15:33:02+00:00",
+          "duplicate_timestamp": "2020-01-01T00:00:00+00:00",
+          "earliest_family": "benign",
+          "duplicate_family": "benign",
+          "binary_label": 0,
+          "x_hash": "0906e927c10b635e34362c6ab692c256073413d369856e62cdda93cc9df28ee6"
+        },
+        {
+          "earliest_sample_id": 109632,
+          "duplicate_sample_id": 109633,
+          "earliest_sha": "7370083d23895b1b9d09ad81e13da2ca152363c45d28daa856447e97573a9916",
+          "duplicate_sha": "55bed534e05f746f9d7b3858d5ed7aa9430c5249f1d150fbd63536e4cf24d706",
+          "earliest_timestamp": "2020-07-04T23:01:33+00:00",
+          "duplicate_timestamp": "2020-07-04T23:01:33+00:00",
+          "earliest_family": "qqpass",
+          "duplicate_family": "qqpass",
+          "binary_label": 1,
+          "x_hash": "71a3647e82a6a091cca0568ac6efe9f5747db9b5a8a5e2b844d72911f1efcfde"
+        },
+        {
+          "earliest_sample_id": 117628,
+          "duplicate_sample_id": 117636,
+          "earliest_sha": "04b4d1e017a86c65a4b9973f2f6913da6aefb4632c3e55e1c49f732501e3fe16",
+          "duplicate_sha": "f4dcb353fc88f5aeab3d79b412ce46ba1ae2f98fc5997fb67b68996f3bf1b052",
+          "earliest_timestamp": "2020-07-25T14:56:17+00:00",
+          "duplicate_timestamp": "2020-07-25T14:59:46+00:00",
+          "earliest_family": "stration",
+          "duplicate_family": "stration",
+          "binary_label": 1,
+          "x_hash": "4baa2d2d922b18e43b2578fe03df0edfc3b356d719ba6734edfbe91dae9ff29e"
+        }
+      ]
+    }
+  },
+  "manifest_audit_executed": true,
+  "manifest_audits": {
+    "joint_cil_dil_main": {
+      "manifest": "manifest_joint_cil_dil_main.csv",
+      "num_rows": 110783,
+      "num_windows": 10,
+      "num_classes": 41,
+      "unique_sample_ids": 110783,
+      "unique_sha256": 110783,
+      "unique_x_hashes": 110783,
+      "cross_split_sha256_overlap": 0,
+      "cross_split_xhash_overlap": 0,
+      "cross_window_sha256_overlap": 0,
+      "cross_window_xhash_overlap": 0,
+      "chronological_window_monotonic": true,
+      "within_group_split_monotonic": true,
+      "split_counts": {
+        "train": 77533,
+        "val": 16636,
+        "test": 16614
+      }
+    },
+    "joint_cil_dil_pilot": {
+      "manifest": "manifest_joint_cil_dil_pilot.csv",
+      "num_rows": 98995,
+      "num_windows": 5,
+      "num_classes": 19,
+      "unique_sample_ids": 98995,
+      "unique_sha256": 98995,
+      "unique_x_hashes": 98995,
+      "cross_split_sha256_overlap": 0,
+      "cross_split_xhash_overlap": 0,
+      "cross_window_sha256_overlap": 0,
+      "cross_window_xhash_overlap": 0,
+      "chronological_window_monotonic": true,
+      "within_group_split_monotonic": true,
+      "split_counts": {
+        "train": 69297,
+        "val": 14847,
+        "test": 14851
+      }
+    },
+    "pure_cil": {
+      "manifest": "manifest_pure_cil.csv",
+      "num_rows": 16277,
+      "num_windows": 10,
+      "num_classes": 50,
+      "unique_sample_ids": 16277,
+      "unique_sha256": 16277,
+      "unique_x_hashes": 16277,
+      "cross_split_sha256_overlap": 0,
+      "cross_split_xhash_overlap": 0,
+      "cross_window_sha256_overlap": 0,
+      "cross_window_xhash_overlap": 0,
+      "chronological_window_monotonic": true,
+      "within_group_split_monotonic": true,
+      "split_counts": {
+        "train": 11391,
+        "val": 2444,
+        "test": 2442
+      }
+    },
+    "pure_dil": {
+      "manifest": "manifest_pure_dil.csv",
+      "num_rows": 103761,
+      "num_windows": 10,
+      "num_classes": 19,
+      "unique_sample_ids": 103761,
+      "unique_sha256": 103761,
+      "unique_x_hashes": 103761,
+      "cross_split_sha256_overlap": 0,
+      "cross_split_xhash_overlap": 0,
+      "cross_window_sha256_overlap": 0,
+      "cross_window_xhash_overlap": 0,
+      "chronological_window_monotonic": true,
+      "within_group_split_monotonic": true,
+      "split_counts": {
+        "train": 72623,
+        "val": 15576,
+        "test": 15562
+      }
+    }
+  }
+}

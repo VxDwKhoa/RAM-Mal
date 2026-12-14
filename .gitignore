@@ -1,0 +1,30 @@
+# Raw datasets, memmap binaries, and heavy artifacts
+*.npz
+*.dat
+*.jsonl
+*.pkl
+*.joblib
+*.pth
+*.pt
+*.ckpt
+*.exe
+*.dll
+*.bin
+
+# Dataset & local output directories
+BODMAS/
+EMBER2024/
+Week*/
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Agent metadata
+.agents/
